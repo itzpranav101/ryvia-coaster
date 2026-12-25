@@ -1,0 +1,253 @@
+(footprint "LED_SK6812MINI-EA_ReverseMount"
+	(version 20241229)
+	(generator "coaster_fps")
+	(layer "F.Cu")
+	(descr "OPSCO SK6812MINI-EA, reverse mount, light through a 3.8 x 3.4 mm board hole; 1.4 mm high above the board")
+	(property "Reference" "REF**"
+		(at 0 -2.6 0)
+		(layer "F.SilkS")
+		(uuid "6cc8ae85-e9d6-533f-a0ae-74b2d005d61a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "LED_SK6812MINI-EA_ReverseMount"
+		(at 0 2.6 0)
+		(layer "F.Fab")
+		(uuid "174949e1-be21-59b2-a8a4-1d55ee809458")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at -2.725 0.755)
+		(size 0.85 0.82)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "7aa8ed31-0b06-529c-be79-57bfaff0c1a3")
+	)
+	(pad "2" smd roundrect
+		(at -2.725 -0.755)
+		(size 0.85 0.82)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "7f7f8b9e-4a94-5460-86b0-007c05edfe4a")
+	)
+	(pad "3" smd roundrect
+		(at 2.725 -0.755)
+		(size 0.85 0.82)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "19a872ab-1983-53da-8ab6-aab6bb0fcbbf")
+	)
+	(pad "4" smd roundrect
+		(at 2.725 0.755)
+		(size 0.85 0.82)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "253dd4b0-7e32-5c6d-b03e-4b8c0f9d260d")
+	)
+	(fp_line
+		(start -1.4 -1.7)
+		(end 1.4 -1.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b7120a8d-21a7-5cc5-9c98-b2b1c44daf31")
+	)
+	(fp_line
+		(start 1.9 -1.2)
+		(end 1.9 1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4886822e-c05b-5283-8eb6-44cf6bf9e75f")
+	)
+	(fp_line
+		(start 1.4 1.7)
+		(end -1.4 1.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "094d9d28-8f98-5c6d-85c2-2831f9a03aa6")
+	)
+	(fp_line
+		(start -1.9 1.2)
+		(end -1.9 -1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "6c0a87b6-b2a1-55d0-b2af-6fad564c605b")
+	)
+	(fp_arc
+		(start 1.4 -1.7)
+		(mid 1.7536 -1.5536)
+		(end 1.9 -1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "2e6ac10a-4c1d-533e-a168-c76b4e88ce59")
+	)
+	(fp_arc
+		(start 1.4 1.7)
+		(mid 1.7536 1.5536)
+		(end 1.9 1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f4f5f85a-6c03-55d4-b589-ddb28cedb382")
+	)
+	(fp_arc
+		(start -1.4 1.7)
+		(mid -1.7536 1.5536)
+		(end -1.9 1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "6c007c5e-1ea2-5076-9656-f28130de8adf")
+	)
+	(fp_arc
+		(start -1.4 -1.7)
+		(mid -1.7536 -1.5536)
+		(end -1.9 -1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3c3099c3-0848-5bdd-93af-3a82271c7424")
+	)
+	(fp_line
+		(start -3.45 -1.95)
+		(end 3.45 -1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bf056455-2bf4-5402-bb90-5742edd35371")
+	)
+	(fp_line
+		(start 3.45 -1.95)
+		(end 3.45 1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "62b3f4fe-4548-58e7-81a0-a5d2cf30fe72")
+	)
+	(fp_line
+		(start 3.45 1.95)
+		(end -3.45 1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4f5b6126-fd9c-5de3-b428-e0f4c78cfb6b")
+	)
+	(fp_line
+		(start -3.45 1.95)
+		(end -3.45 -1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5c751178-e611-5630-8634-55e664c47579")
+	)
+	(fp_line
+		(start -1.6 -1.4)
+		(end 1.6 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f780b950-fc72-5ff7-a8d9-1d050f5ba4cf")
+	)
+	(fp_line
+		(start 1.6 -1.4)
+		(end 1.6 1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2f74edb1-6056-501d-ae67-0c548af37dc7")
+	)
+	(fp_line
+		(start 1.6 1.4)
+		(end -1.6 1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6547b55d-0d35-5e7e-9a5e-ea3e8fb0168c")
+	)
+	(fp_line
+		(start -1.6 1.4)
+		(end -1.6 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ac498887-1649-5828-9044-a9bcaae7b5b5")
+	)
+	(fp_line
+		(start -1.6 0.9)
+		(end -1.1 1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "070d9bbd-ba02-54d5-8cdb-ffb37a8ab34f")
+	)
+	(fp_circle
+		(center -3.65 0.755)
+		(end -3.53 0.755)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "aeb3e5cb-3f08-56dd-99bc-500cf8cf5192")
+	)
+	(model "${KIPRJMOD}/lib/3d/LED_SK6812MINI-EA_ReverseMount.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

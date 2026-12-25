@@ -1,0 +1,7 @@
+(footprint "TestPad_D1.5mm" (version 20241229) (generator "coaster_fps") (layer "F.Cu") (descr "bare round test pad, 1.5 mm")
+  (property "Reference" "REF**" (at 0 -1.6 0) (layer "F.SilkS") (uuid "d70d4cf1-6a59-5510-a794-0daca69fc7fc") (effects (font (size 0.8 0.8) (thickness 0.12))))
+  (property "Value" "TestPad_D1.5mm" (at 0 1.6 0) (layer "F.Fab") (uuid "8233b0cc-3f94-5b02-9129-db5ce8a6f962") (effects (font (size 0.8 0.8) (thickness 0.12))))
+  (attr exclude_from_pos_files exclude_from_bom)
+  (pad "1" smd circle (at 0 0) (size 1.5 1.5) (layers "F.Cu" "F.Mask") (uuid "77660d76-b7b5-5f83-8fdc-ab716a768b39"))
+  (fp_circle (center 0 0) (end 1.25 0) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "9a4441b0-94c7-58cc-8607-1778626d09d8"))
+)

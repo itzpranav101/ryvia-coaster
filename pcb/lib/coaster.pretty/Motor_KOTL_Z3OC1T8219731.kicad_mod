@@ -1,0 +1,339 @@
+(footprint "Motor_KOTL_Z3OC1T8219731"
+	(version 20241229)
+	(generator "coaster_fps")
+	(layer "F.Cu")
+	(descr "KOTL Z3OC1T8219731 / LEADER LD-SM-430 reflow vibration motor, 11 x 4.6 x 3.6 mm; weight end is +Y")
+	(property "Reference" "REF**"
+		(at 0 -4.8 0)
+		(layer "F.SilkS")
+		(uuid "3d0122e4-79f1-57e3-aab4-e468364ea100")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Motor_KOTL_Z3OC1T8219731"
+		(at 0 8.4 0)
+		(layer "F.Fab")
+		(uuid "fa43da26-6387-5682-b8c9-1c15ab06a25e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at -1.6 -2.475)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "d3dff5ec-46a8-588c-9d76-20d436c852d1")
+	)
+	(pad "2" smd roundrect
+		(at 1.6 -2.475)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "0d124327-35a6-5c70-b946-6fe732b0285f")
+	)
+	(pad "MP" smd roundrect
+		(at 0 -1.925)
+		(size 1 1.6)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0)
+		(uuid "dbbe97e5-d554-5797-85dd-8cd9b19bd882")
+	)
+	(pad "MP" smd roundrect
+		(at 0 1.075)
+		(size 3.4 4.4)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0)
+		(uuid "0cc6a5bf-9e15-5c0c-b7e0-07ee0bfbe75f")
+	)
+	(pad "" smd roundrect
+		(at 0 -1.925)
+		(size 0.8 1.4)
+		(layers "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "f173a56a-61af-54ce-9005-9f94471fa211")
+	)
+	(pad "" smd roundrect
+		(at -0.85 -0.375)
+		(size 1.4 1.2)
+		(layers "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "1ddd0f28-a5d4-5ea0-81c7-cd35ba2ac878")
+	)
+	(pad "" smd roundrect
+		(at -0.85 1.075)
+		(size 1.4 1.2)
+		(layers "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "69997a63-1961-595d-824f-e0098a03cb3f")
+	)
+	(pad "" smd roundrect
+		(at -0.85 2.525)
+		(size 1.4 1.2)
+		(layers "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "be3f1132-23bb-5691-a86c-1b75ce56f0a9")
+	)
+	(pad "" smd roundrect
+		(at 0.85 -0.375)
+		(size 1.4 1.2)
+		(layers "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "a9dfeb3e-a308-52e1-9b18-e1d7d6ae7882")
+	)
+	(pad "" smd roundrect
+		(at 0.85 1.075)
+		(size 1.4 1.2)
+		(layers "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "24130c43-7349-57f1-8aee-0d9ee2c52647")
+	)
+	(pad "" smd roundrect
+		(at 0.85 2.525)
+		(size 1.4 1.2)
+		(layers "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "0c6fddf8-5f30-5f53-88ba-d7a392ef18dd")
+	)
+	(fp_line
+		(start -2 -3.475)
+		(end 2 -3.475)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d20078a1-16cd-55bf-a93e-cb66ab480749")
+	)
+	(fp_line
+		(start 2 -3.475)
+		(end 2 3.225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f7748521-8370-5e19-a0fe-28c0d8cdbb0d")
+	)
+	(fp_line
+		(start 2 3.225)
+		(end -2 3.225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "21dba7ab-0515-5c00-88c5-16e66afad9f8")
+	)
+	(fp_line
+		(start -2 3.225)
+		(end -2 -3.475)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e6fae468-a4a6-5dc2-a99a-846c0dd7569b")
+	)
+	(fp_line
+		(start -1.7 4.025)
+		(end 1.7 4.025)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7e954afa-b459-55c0-bdc5-b408b2e9490f")
+	)
+	(fp_line
+		(start 1.7 4.025)
+		(end 1.7 7.025)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4209ab86-3681-5d56-a45c-32de90646284")
+	)
+	(fp_line
+		(start 1.7 7.025)
+		(end -1.7 7.025)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9032c50a-ec2e-5566-8066-677cde15c911")
+	)
+	(fp_line
+		(start -1.7 7.025)
+		(end -1.7 4.025)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "057bdf1f-84ca-52b4-9abd-c9e44e120434")
+	)
+	(fp_line
+		(start -2.55 -4.075)
+		(end 2.55 -4.075)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "99938425-2ffd-5ce6-a9f4-d8b8f2a3f96d")
+	)
+	(fp_line
+		(start 2.55 -4.075)
+		(end 2.55 3.725)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "767f7d78-d389-5721-8de3-c50a3c8f1b0c")
+	)
+	(fp_line
+		(start 2.55 3.725)
+		(end 2.2 3.725)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2e1a0214-7852-5b71-bdde-3e6e25985e64")
+	)
+	(fp_line
+		(start 2.2 3.725)
+		(end 2.2 7.625)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6b39af23-1e09-5e93-afc4-318f9086211f")
+	)
+	(fp_line
+		(start 2.2 7.625)
+		(end -2.2 7.625)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "aeb0033a-d3cb-54e5-a602-8a6ab2e6edc0")
+	)
+	(fp_line
+		(start -2.2 7.625)
+		(end -2.2 3.725)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1300e3ec-d9d4-5471-836a-a3f4f1887bc4")
+	)
+	(fp_line
+		(start -2.2 3.725)
+		(end -2.55 3.725)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9f0d5013-81d6-5924-9f76-24d04ed309e6")
+	)
+	(fp_line
+		(start -2.55 3.725)
+		(end -2.55 -4.075)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "525d05b4-6974-5266-9c06-d5ebef9f94b5")
+	)
+	(fp_line
+		(start -2.45 -1.375)
+		(end -2.45 3.325)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c05b228d-6725-5beb-846f-ad6317690db3")
+	)
+	(fp_line
+		(start -2.45 3.325)
+		(end -2.2 3.325)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d5bc03f7-4892-59bc-a501-02c335260707")
+	)
+	(fp_line
+		(start 2.45 -1.375)
+		(end 2.45 3.325)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "51aadb0c-852d-5677-b962-e696e1a80bdb")
+	)
+	(fp_line
+		(start 2.45 3.325)
+		(end 2.2 3.325)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c634197b-27d8-59b9-89e9-9c9d43614d3c")
+	)
+	(fp_text user "+"
+		(at -2.75 -2.575 0)
+		(layer "F.SilkS")
+		(uuid "6f1144f8-927f-5fcd-b645-d4b763b9da05")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "SPINS"
+		(at 0 5.525 0)
+		(layer "F.Fab")
+		(uuid "b3343611-328f-5f7e-a320-6a4604f21964")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(model "${KIPRJMOD}/lib/3d/Motor_KOTL_Z3OC1T8219731.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

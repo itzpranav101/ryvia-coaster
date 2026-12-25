@@ -1,0 +1,934 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		002D31C9124E4C3BB4646D81 /* HandLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A534E94752F6EA8EB2B7D0A6 /* HandLog.swift */; };
+		089839594CC57094F0FCDE09 /* Touch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E3C45F5314DC4D504AF789C /* Touch.swift */; };
+		0A4C5C22D59D0105E2816C74 /* SipsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D035FBE6971258550DD168E /* SipsCard.swift */; };
+		0B352DD749000509DEBD5CC6 /* Coaster.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD99598711162F113DB65CA7 /* Coaster.swift */; };
+		0D12CFE4E4B9AC7A06A01195 /* HoursSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5D1F5926DE09BF2D9C3BB60 /* HoursSheet.swift */; };
+		1682138EE83AC4CA590232FE /* DaysPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64FD5C279BCCD9EAE73DD49C /* DaysPage.swift */; };
+		1F5667A515295A9671755080 /* SharedMailbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A37144F3B382DE966F391DE /* SharedMailbox.swift */; };
+		1FDA567EA816BB71BEE9E95C /* SipLines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BA98023175529451DE779DE /* SipLines.swift */; };
+		22F7A50E1564DB308864073D /* LampPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35427F69FDBED54B961D5921 /* LampPage.swift */; };
+		2786421ED8EEEBAFD714E9A3 /* Snapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AC0ABA1B5DF8BFF361EA10A /* Snapshot.swift */; };
+		2858633B4E0FD161F28193E3 /* SetupPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C9670AEDC260E64F4428BE7 /* SetupPages.swift */; };
+		291F2B3FB989E87FD0D50477 /* Moves.swift in Sources */ = {isa = PBXBuildFile; fileRef = 767035819AEA4476A6B5D04C /* Moves.swift */; };
+		29BFB1BDD3F1BB6086846D63 /* coaster.mesh in Resources */ = {isa = PBXBuildFile; fileRef = 68A10CAB232ADB90C59BCCDD /* coaster.mesh */; };
+		329A7EFC4B0D122F459DCCF1 /* StageDirector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10F7C7E9D794F208C3371CC9 /* StageDirector.swift */; };
+		33EFC07D8F5231B3E5D29764 /* NowhereLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CBA1E1769E60BA66320273B /* NowhereLink.swift */; };
+		3977A84F41B581A90FBBB51B /* PhoneAlarm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29169F59CA6657196C20A016 /* PhoneAlarm.swift */; };
+		3A06FB1A32F7F5C8EFC9BA96 /* HandLogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 078C223B08C961FCB6541C01 /* HandLogTests.swift */; };
+		3F196CDB4C69B885A6F140C1 /* CoasterWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 99B3989273E58A148FB22601 /* CoasterWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		3F397E47210AF064402E0D5C /* Mailbox.txt in Resources */ = {isa = PBXBuildFile; fileRef = 432A613196FB29E064B3E92F /* Mailbox.txt */; };
+		43BCA2B21B67CA486F6F6306 /* DayHours.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE7DB81B1146C97A3AD97798 /* DayHours.swift */; };
+		43D92DFF95EC02659B170D9E /* LookChooser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2DC821D8DEC0B05BCC6860B /* LookChooser.swift */; };
+		4524CE771C613033408B8268 /* AppModel+Light.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEBE6864BDA0138360EF3330 /* AppModel+Light.swift */; };
+		4B88259D8778C4DFA44BBD5E /* Style.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD3B8D925C5F9C88F667471 /* Style.swift */; };
+		4C083960FB8BE3927DE07859 /* Strengths.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2DE4ACFB5D1356DF35FF539 /* Strengths.swift */; };
+		4DF0349A887621F999462285 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D4F64BFA4931CEE177F682 /* AppModel.swift */; };
+		5214EEE7BD97F3242F7DD1E1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 98EAF681ECB96AC81854F1F4 /* Assets.xcassets */; };
+		5491377148F880BC5978091D /* LightPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE3825CD6CDA88762F501909 /* LightPage.swift */; };
+		575CBECE3C3DB48BACA3FEFC /* Motion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E56714C80EEDF21E4F39FB /* Motion.swift */; };
+		57F154D81CF02628EFC73F60 /* TimerActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A75266D82C669DF356ADF8 /* TimerActivity.swift */; };
+		597BB3CD2DED557F91455F86 /* CoasterEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A8FE7E1E1A4071333FDF78 /* CoasterEntity.swift */; };
+		602E310F24EE128A375E452C /* LiveTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C387E669DA26A35AB072480 /* LiveTimer.swift */; };
+		642120E8765625CB1AB3BEDF /* Widgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 323B2C79E314E8EC46ADC745 /* Widgets.swift */; };
+		64EF74A8086957B0B7352F6C /* TimerPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53393B38FC0962FA009043CE /* TimerPage.swift */; };
+		6F54BE899910EEBC711874D5 /* LookGallery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1D4948F13423F1604CFAF51 /* LookGallery.swift */; };
+		819EA916BAFFAA7A75334D82 /* TimerIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69495170F8D6AAAA718778D5 /* TimerIntents.swift */; };
+		826DACD67A7D3090B4C76D6E /* CoasterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEBDE0D8AC029694E5CA9B4F /* CoasterApp.swift */; };
+		85A841949B14E11BE148C68E /* DrinksSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6537D8866C4E4B569CE090B8 /* DrinksSheet.swift */; };
+		871F68500304B0A1D2DCD7D9 /* CoasterRemote in Frameworks */ = {isa = PBXBuildFile; productRef = D36AD5F7F684217FDE96E311 /* CoasterRemote */; };
+		8C1F77FC71D9C121A61B05CA /* WaterDiary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AABCE5A34D4BE2F76755484 /* WaterDiary.swift */; };
+		8D664D740C3FECC30278F440 /* OpeningFilm.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0405EF3A2276B20BFAB4AF4 /* OpeningFilm.swift */; };
+		8FCF6145435E9CC229F8CD74 /* Times.swift in Sources */ = {isa = PBXBuildFile; fileRef = D564D0D83CC831F44ABA222D /* Times.swift */; };
+		8FDA6376D0FADF0C654E305E /* CoasterRemote in Frameworks */ = {isa = PBXBuildFile; productRef = 2A0A08507D3F9582A23F67FE /* CoasterRemote */; };
+		932DF6AD7EAE0B616B7F3353 /* LightDesk.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4F77CD364F69C4E85EA889B /* LightDesk.swift */; };
+		963CFB802680AF46AB1CC50C /* Records.swift in Sources */ = {isa = PBXBuildFile; fileRef = E032E515C4A11FC749BB4005 /* Records.swift */; };
+		A4D1E6EC9C0C52391D2EAE9C /* StageRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 822E03D00D1D8EFA58C88314 /* StageRenderer.swift */; };
+		AABEF312A584A0AFB99D7487 /* Glide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F3E0A3BAD3EEC782A30C65C /* Glide.swift */; };
+		AB17EA37CC91909601F05148 /* Shots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D6DF4CBFDCD45815A5212A7 /* Shots.swift */; };
+		AFF01F1ACD08AD30514F0E7C /* PhoneSide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634D4248969615942BA34B5D /* PhoneSide.swift */; };
+		B5AD7BA95480D514D6D53984 /* Stage.shader in Resources */ = {isa = PBXBuildFile; fileRef = 2A23D443150F2B88D120B03C /* Stage.shader */; };
+		B5E1873DC1AB8C819587D57A /* AllCoasters.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9DF289817563908C22A1A23 /* AllCoasters.swift */; };
+		B8B3D2C07010AA028F915C19 /* Sample.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11E32FD7DDBCD35C0480FA3 /* Sample.swift */; };
+		B95504762AA4BCECF11710DE /* DiscFace.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC7385B28A3CA7C1F914A41B /* DiscFace.swift */; };
+		B9F03B840719282DA197E0A9 /* LightIdeas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8479A5D840F445A5B49C310B /* LightIdeas.swift */; };
+		BC6F4840445A32CE474D48F4 /* Rows.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD179789FAD89C95F235B70 /* Rows.swift */; };
+		BE76CE3D17DB6E7EC9BA41C0 /* DayDots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 210C3AD55B9F54E0F04E4217 /* DayDots.swift */; };
+		C2C3869AFC0878B64D4EA0FA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F32358F7D3A5296E8B3EDC25 /* Assets.xcassets */; };
+		C5CB6FB17FCBD8DF3F589D12 /* CoasterKit in Frameworks */ = {isa = PBXBuildFile; productRef = DBB603B6F29DFA80947FEDE8 /* CoasterKit */; };
+		C7CB1B724AC76BA1ABC1E296 /* CoasterSmart in Frameworks */ = {isa = PBXBuildFile; productRef = 02881E85886C3C6B8A85BD8E /* CoasterSmart */; };
+		CBC5FED9607F72522C48500A /* Snapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AC0ABA1B5DF8BFF361EA10A /* Snapshot.swift */; };
+		CDA38665BA14D36D5A4EE3ED /* SetupModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8701739A37D5D93FFADB51CD /* SetupModel.swift */; };
+		DA3AAE2EC7401396CE8695BC /* Install.swift in Sources */ = {isa = PBXBuildFile; fileRef = F59B30608B61D7DB3398BFAA /* Install.swift */; };
+		DDBA428DD3CF45A39FE987E5 /* SettingsSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECF03DD14FF671CF0F951A94 /* SettingsSheets.swift */; };
+		DF179EBF230895FE98B445FF /* CoasterEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A8FE7E1E1A4071333FDF78 /* CoasterEntity.swift */; };
+		DF50B14E79EE5D72D3A0D2CA /* CoasterKit in Frameworks */ = {isa = PBXBuildFile; productRef = A077D97C3A7986FFF48D9F6E /* CoasterKit */; };
+		E118C3765A6A2D82628DB81F /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9AB6B374D0B367931FE0656 /* RootView.swift */; };
+		E3BBD6ADE5463A0D0A2C588C /* Hue.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB07A6FB6B06BB2C02010BE0 /* Hue.swift */; };
+		EA784C93DCC3CC1F1F317207 /* SiriIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 262934AD2B8C6C3F398AC93F /* SiriIntents.swift */; };
+		EBF84AA25CA258223228F163 /* ModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBC389A2862E387179C99D97 /* ModelTests.swift */; };
+		EC903A0A816A011CFC215F55 /* StageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DDCA52B6C9784CB3B9A23E9 /* StageView.swift */; };
+		F49496DF791EA82FCBD31E9E /* TimerActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A75266D82C669DF356ADF8 /* TimerActivity.swift */; };
+		F544D98A5591A7001DBFD32E /* Dial.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9B999E922344FABE43A143D /* Dial.swift */; };
+		F6CCB9C20641990A256302E0 /* TimerIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69495170F8D6AAAA718778D5 /* TimerIntents.swift */; };
+		FC8708EDFEA827BE9FEBD176 /* Finish.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BB9F735FCD6EBAF36AC238D /* Finish.swift */; };
+		FC9DAECE33B4E32828881D60 /* HomePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 693D9217BE9457E17558B4A6 /* HomePage.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2B27627C1583A1AD5E97BDB4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0B48ECD11E037DA2E4A008BE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A202315EA1E51CAFA677E2D6;
+			remoteInfo = CoasterWidgets;
+		};
+		F5E57E0773E063FB81D4039F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0B48ECD11E037DA2E4A008BE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 92F9FDAEAB5025653AFDFCB1;
+			remoteInfo = Coaster;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4476FF709C91727608388467 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				3F196CDB4C69B885A6F140C1 /* CoasterWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03A75266D82C669DF356ADF8 /* TimerActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerActivity.swift; sourceTree = "<group>"; };
+		078C223B08C961FCB6541C01 /* HandLogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandLogTests.swift; sourceTree = "<group>"; };
+		10F7C7E9D794F208C3371CC9 /* StageDirector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageDirector.swift; sourceTree = "<group>"; };
+		1984D55D3E9B207362693759 /* CoasterTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CoasterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1BB9F735FCD6EBAF36AC238D /* Finish.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Finish.swift; sourceTree = "<group>"; };
+		1C9670AEDC260E64F4428BE7 /* SetupPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupPages.swift; sourceTree = "<group>"; };
+		1D035FBE6971258550DD168E /* SipsCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SipsCard.swift; sourceTree = "<group>"; };
+		1D6DF4CBFDCD45815A5212A7 /* Shots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shots.swift; sourceTree = "<group>"; };
+		1E3C45F5314DC4D504AF789C /* Touch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Touch.swift; sourceTree = "<group>"; };
+		210C3AD55B9F54E0F04E4217 /* DayDots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayDots.swift; sourceTree = "<group>"; };
+		262934AD2B8C6C3F398AC93F /* SiriIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriIntents.swift; sourceTree = "<group>"; };
+		29169F59CA6657196C20A016 /* PhoneAlarm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneAlarm.swift; sourceTree = "<group>"; };
+		2A23D443150F2B88D120B03C /* Stage.shader */ = {isa = PBXFileReference; path = Stage.shader; sourceTree = "<group>"; };
+		2A37144F3B382DE966F391DE /* SharedMailbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedMailbox.swift; sourceTree = "<group>"; };
+		323B2C79E314E8EC46ADC745 /* Widgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Widgets.swift; sourceTree = "<group>"; };
+		35427F69FDBED54B961D5921 /* LampPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LampPage.swift; sourceTree = "<group>"; };
+		3AD3B8D925C5F9C88F667471 /* Style.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Style.swift; sourceTree = "<group>"; };
+		40AC9ED7EFDBBB5E9746DC8B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		432A613196FB29E064B3E92F /* Mailbox.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Mailbox.txt; sourceTree = "<group>"; };
+		4C387E669DA26A35AB072480 /* LiveTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveTimer.swift; sourceTree = "<group>"; };
+		4DDCA52B6C9784CB3B9A23E9 /* StageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageView.swift; sourceTree = "<group>"; };
+		53393B38FC0962FA009043CE /* TimerPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerPage.swift; sourceTree = "<group>"; };
+		5AABCE5A34D4BE2F76755484 /* WaterDiary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterDiary.swift; sourceTree = "<group>"; };
+		5AC0ABA1B5DF8BFF361EA10A /* Snapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snapshot.swift; sourceTree = "<group>"; };
+		634D4248969615942BA34B5D /* PhoneSide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneSide.swift; sourceTree = "<group>"; };
+		64FD5C279BCCD9EAE73DD49C /* DaysPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DaysPage.swift; sourceTree = "<group>"; };
+		6537D8866C4E4B569CE090B8 /* DrinksSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrinksSheet.swift; sourceTree = "<group>"; };
+		67A8FE7E1E1A4071333FDF78 /* CoasterEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoasterEntity.swift; sourceTree = "<group>"; };
+		67E56714C80EEDF21E4F39FB /* Motion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Motion.swift; sourceTree = "<group>"; };
+		68A10CAB232ADB90C59BCCDD /* coaster.mesh */ = {isa = PBXFileReference; path = coaster.mesh; sourceTree = "<group>"; };
+		693D9217BE9457E17558B4A6 /* HomePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePage.swift; sourceTree = "<group>"; };
+		69495170F8D6AAAA718778D5 /* TimerIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerIntents.swift; sourceTree = "<group>"; };
+		6BA98023175529451DE779DE /* SipLines.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SipLines.swift; sourceTree = "<group>"; };
+		767035819AEA4476A6B5D04C /* Moves.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Moves.swift; sourceTree = "<group>"; };
+		7704ED8CAFE497BF5A1871C3 /* CoasterWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CoasterWidgets.entitlements; sourceTree = "<group>"; };
+		822E03D00D1D8EFA58C88314 /* StageRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageRenderer.swift; sourceTree = "<group>"; };
+		8479A5D840F445A5B49C310B /* LightIdeas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightIdeas.swift; sourceTree = "<group>"; };
+		8701739A37D5D93FFADB51CD /* SetupModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupModel.swift; sourceTree = "<group>"; };
+		98EAF681ECB96AC81854F1F4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		99B3989273E58A148FB22601 /* CoasterWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = CoasterWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9CBA1E1769E60BA66320273B /* NowhereLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowhereLink.swift; sourceTree = "<group>"; };
+		9F3E0A3BAD3EEC782A30C65C /* Glide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Glide.swift; sourceTree = "<group>"; };
+		A1B6AA07C507B7B6A95501A4 /* Coaster.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Coaster.entitlements; sourceTree = "<group>"; };
+		A1D4948F13423F1604CFAF51 /* LookGallery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LookGallery.swift; sourceTree = "<group>"; };
+		A2DC821D8DEC0B05BCC6860B /* LookChooser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LookChooser.swift; sourceTree = "<group>"; };
+		A534E94752F6EA8EB2B7D0A6 /* HandLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandLog.swift; sourceTree = "<group>"; };
+		A9DF289817563908C22A1A23 /* AllCoasters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllCoasters.swift; sourceTree = "<group>"; };
+		ACD179789FAD89C95F235B70 /* Rows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Rows.swift; sourceTree = "<group>"; };
+		AEBDE0D8AC029694E5CA9B4F /* CoasterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoasterApp.swift; sourceTree = "<group>"; };
+		B4F77CD364F69C4E85EA889B /* LightDesk.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightDesk.swift; sourceTree = "<group>"; };
+		BBE3C0653C85607CF8B5F88E /* Coaster.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Coaster.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD99598711162F113DB65CA7 /* Coaster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coaster.swift; sourceTree = "<group>"; };
+		BDE4A5BC1963C5A866EF03AE /* coaster-app */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "coaster-app"; path = "../coaster-app"; sourceTree = SOURCE_ROOT; };
+		C0405EF3A2276B20BFAB4AF4 /* OpeningFilm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpeningFilm.swift; sourceTree = "<group>"; };
+		C11E32FD7DDBCD35C0480FA3 /* Sample.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sample.swift; sourceTree = "<group>"; };
+		CB07A6FB6B06BB2C02010BE0 /* Hue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hue.swift; sourceTree = "<group>"; };
+		CE3825CD6CDA88762F501909 /* LightPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightPage.swift; sourceTree = "<group>"; };
+		D564D0D83CC831F44ABA222D /* Times.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Times.swift; sourceTree = "<group>"; };
+		D5D4F64BFA4931CEE177F682 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		D9B999E922344FABE43A143D /* Dial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dial.swift; sourceTree = "<group>"; };
+		E032E515C4A11FC749BB4005 /* Records.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Records.swift; sourceTree = "<group>"; };
+		E5D1F5926DE09BF2D9C3BB60 /* HoursSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoursSheet.swift; sourceTree = "<group>"; };
+		E9AB6B374D0B367931FE0656 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		ECF03DD14FF671CF0F951A94 /* SettingsSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSheets.swift; sourceTree = "<group>"; };
+		EEBE6864BDA0138360EF3330 /* AppModel+Light.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppModel+Light.swift"; sourceTree = "<group>"; };
+		F2DE4ACFB5D1356DF35FF539 /* Strengths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strengths.swift; sourceTree = "<group>"; };
+		F32358F7D3A5296E8B3EDC25 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F59B30608B61D7DB3398BFAA /* Install.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Install.swift; sourceTree = "<group>"; };
+		F9B636620A0AC40CE496DA44 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FBC389A2862E387179C99D97 /* ModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelTests.swift; sourceTree = "<group>"; };
+		FC7385B28A3CA7C1F914A41B /* DiscFace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscFace.swift; sourceTree = "<group>"; };
+		FE7DB81B1146C97A3AD97798 /* DayHours.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayHours.swift; sourceTree = "<group>"; };
+		"TEMP_836D2A0F-12E9-4BB6-B062-DEAFF76393B4" /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		77AD526FCD2050FE511E9D35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5CB6FB17FCBD8DF3F589D12 /* CoasterKit in Frameworks */,
+				C7CB1B724AC76BA1ABC1E296 /* CoasterSmart in Frameworks */,
+				8FDA6376D0FADF0C654E305E /* CoasterRemote in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8EDB749D56D90CF57F70A89D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF50B14E79EE5D72D3A0D2CA /* CoasterKit in Frameworks */,
+				871F68500304B0A1D2DCD7D9 /* CoasterRemote in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		011784E2838B9216A52F062E /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				98EAF681ECB96AC81854F1F4 /* Assets.xcassets */,
+				7704ED8CAFE497BF5A1871C3 /* CoasterWidgets.entitlements */,
+				F9B636620A0AC40CE496DA44 /* Info.plist */,
+				323B2C79E314E8EC46ADC745 /* Widgets.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		1921FAC41B70D84EBE30D51E /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				BDE4A5BC1963C5A866EF03AE /* coaster-app */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		22774F3F1D112003F799DC7C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F32358F7D3A5296E8B3EDC25 /* Assets.xcassets */,
+				A1B6AA07C507B7B6A95501A4 /* Coaster.entitlements */,
+				AEBDE0D8AC029694E5CA9B4F /* CoasterApp.swift */,
+				40AC9ED7EFDBBB5E9746DC8B /* Info.plist */,
+				A2DF027D50E7D0ECDBF5D99D /* Model */,
+				A130857900B062280866C377 /* Resources */,
+				65F0A1DC86B2416F07F48281 /* Stage */,
+				2DCADEB8B212FE8A533A24A2 /* System */,
+				8D21CDC81111E9182FE67B89 /* UI */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2D0B1907A412C54AADBDA9B6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BBE3C0653C85607CF8B5F88E /* Coaster.app */,
+				1984D55D3E9B207362693759 /* CoasterTests.xctest */,
+				99B3989273E58A148FB22601 /* CoasterWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2DCADEB8B212FE8A533A24A2 /* System */ = {
+			isa = PBXGroup;
+			children = (
+				F59B30608B61D7DB3398BFAA /* Install.swift */,
+				4C387E669DA26A35AB072480 /* LiveTimer.swift */,
+				9CBA1E1769E60BA66320273B /* NowhereLink.swift */,
+				29169F59CA6657196C20A016 /* PhoneAlarm.swift */,
+				634D4248969615942BA34B5D /* PhoneSide.swift */,
+				C11E32FD7DDBCD35C0480FA3 /* Sample.swift */,
+				262934AD2B8C6C3F398AC93F /* SiriIntents.swift */,
+				1E3C45F5314DC4D504AF789C /* Touch.swift */,
+				5AABCE5A34D4BE2F76755484 /* WaterDiary.swift */,
+			);
+			path = System;
+			sourceTree = "<group>";
+		};
+		4D6876F1D1B0F22494B33018 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				078C223B08C961FCB6541C01 /* HandLogTests.swift */,
+				FBC389A2862E387179C99D97 /* ModelTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		65F0A1DC86B2416F07F48281 /* Stage */ = {
+			isa = PBXGroup;
+			children = (
+				FC7385B28A3CA7C1F914A41B /* DiscFace.swift */,
+				9F3E0A3BAD3EEC782A30C65C /* Glide.swift */,
+				767035819AEA4476A6B5D04C /* Moves.swift */,
+				C0405EF3A2276B20BFAB4AF4 /* OpeningFilm.swift */,
+				1D6DF4CBFDCD45815A5212A7 /* Shots.swift */,
+				10F7C7E9D794F208C3371CC9 /* StageDirector.swift */,
+				822E03D00D1D8EFA58C88314 /* StageRenderer.swift */,
+				4DDCA52B6C9784CB3B9A23E9 /* StageView.swift */,
+			);
+			path = Stage;
+			sourceTree = "<group>";
+		};
+		8D21CDC81111E9182FE67B89 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				A9DF289817563908C22A1A23 /* AllCoasters.swift */,
+				210C3AD55B9F54E0F04E4217 /* DayDots.swift */,
+				64FD5C279BCCD9EAE73DD49C /* DaysPage.swift */,
+				6537D8866C4E4B569CE090B8 /* DrinksSheet.swift */,
+				1BB9F735FCD6EBAF36AC238D /* Finish.swift */,
+				693D9217BE9457E17558B4A6 /* HomePage.swift */,
+				E5D1F5926DE09BF2D9C3BB60 /* HoursSheet.swift */,
+				35427F69FDBED54B961D5921 /* LampPage.swift */,
+				CE3825CD6CDA88762F501909 /* LightPage.swift */,
+				A2DC821D8DEC0B05BCC6860B /* LookChooser.swift */,
+				A1D4948F13423F1604CFAF51 /* LookGallery.swift */,
+				67E56714C80EEDF21E4F39FB /* Motion.swift */,
+				E9AB6B374D0B367931FE0656 /* RootView.swift */,
+				ACD179789FAD89C95F235B70 /* Rows.swift */,
+				ECF03DD14FF671CF0F951A94 /* SettingsSheets.swift */,
+				1C9670AEDC260E64F4428BE7 /* SetupPages.swift */,
+				6BA98023175529451DE779DE /* SipLines.swift */,
+				1D035FBE6971258550DD168E /* SipsCard.swift */,
+				F2DE4ACFB5D1356DF35FF539 /* Strengths.swift */,
+				3AD3B8D925C5F9C88F667471 /* Style.swift */,
+				53393B38FC0962FA009043CE /* TimerPage.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		8FF478FD1642CFF1DD06923B /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				67A8FE7E1E1A4071333FDF78 /* CoasterEntity.swift */,
+				5AC0ABA1B5DF8BFF361EA10A /* Snapshot.swift */,
+				03A75266D82C669DF356ADF8 /* TimerActivity.swift */,
+				69495170F8D6AAAA718778D5 /* TimerIntents.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A130857900B062280866C377 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				68A10CAB232ADB90C59BCCDD /* coaster.mesh */,
+				432A613196FB29E064B3E92F /* Mailbox.txt */,
+				2A23D443150F2B88D120B03C /* Stage.shader */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A2DF027D50E7D0ECDBF5D99D /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				D5D4F64BFA4931CEE177F682 /* AppModel.swift */,
+				EEBE6864BDA0138360EF3330 /* AppModel+Light.swift */,
+				BD99598711162F113DB65CA7 /* Coaster.swift */,
+				FE7DB81B1146C97A3AD97798 /* DayHours.swift */,
+				D9B999E922344FABE43A143D /* Dial.swift */,
+				A534E94752F6EA8EB2B7D0A6 /* HandLog.swift */,
+				CB07A6FB6B06BB2C02010BE0 /* Hue.swift */,
+				B4F77CD364F69C4E85EA889B /* LightDesk.swift */,
+				8479A5D840F445A5B49C310B /* LightIdeas.swift */,
+				E032E515C4A11FC749BB4005 /* Records.swift */,
+				8701739A37D5D93FFADB51CD /* SetupModel.swift */,
+				2A37144F3B382DE966F391DE /* SharedMailbox.swift */,
+				D564D0D83CC831F44ABA222D /* Times.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		C8EDD3690C8DF62836C851E1 = {
+			isa = PBXGroup;
+			children = (
+				22774F3F1D112003F799DC7C /* App */,
+				1921FAC41B70D84EBE30D51E /* Packages */,
+				8FF478FD1642CFF1DD06923B /* Shared */,
+				4D6876F1D1B0F22494B33018 /* Tests */,
+				011784E2838B9216A52F062E /* Widgets */,
+				2D0B1907A412C54AADBDA9B6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		"TEMP_F151BC89-6201-4345-AF8F-9C4717580E55" /* coaster-ios */ = {
+			isa = PBXGroup;
+			children = (
+				"TEMP_836D2A0F-12E9-4BB6-B062-DEAFF76393B4" /* Signing.xcconfig */,
+			);
+			path = "coaster-ios";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7B7FACFC43CC0037053DCA5D /* CoasterTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1674001126AB191F0D6276EF /* Build configuration list for PBXNativeTarget "CoasterTests" */;
+			buildPhases = (
+				C68075089E993879F055C6E8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9511A668228DAD242E383254 /* PBXTargetDependency */,
+			);
+			name = CoasterTests;
+			packageProductDependencies = (
+			);
+			productName = CoasterTests;
+			productReference = 1984D55D3E9B207362693759 /* CoasterTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		92F9FDAEAB5025653AFDFCB1 /* Coaster */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 351B0580F30C32563D808869 /* Build configuration list for PBXNativeTarget "Coaster" */;
+			buildPhases = (
+				E7C358F052FE487A4E960C46 /* Sources */,
+				899747A2C0D2C6A4574F11C3 /* Resources */,
+				77AD526FCD2050FE511E9D35 /* Frameworks */,
+				4476FF709C91727608388467 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9A8E3C448E4F4F011DDAB517 /* PBXTargetDependency */,
+			);
+			name = Coaster;
+			packageProductDependencies = (
+				DBB603B6F29DFA80947FEDE8 /* CoasterKit */,
+				02881E85886C3C6B8A85BD8E /* CoasterSmart */,
+				2A0A08507D3F9582A23F67FE /* CoasterRemote */,
+			);
+			productName = Coaster;
+			productReference = BBE3C0653C85607CF8B5F88E /* Coaster.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A202315EA1E51CAFA677E2D6 /* CoasterWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F45B5B052A32E2662439AAF4 /* Build configuration list for PBXNativeTarget "CoasterWidgets" */;
+			buildPhases = (
+				3B8E89EE43B253DD3617470D /* Sources */,
+				A7DCE105B550F6AC861CF618 /* Resources */,
+				8EDB749D56D90CF57F70A89D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CoasterWidgets;
+			packageProductDependencies = (
+				A077D97C3A7986FFF48D9F6E /* CoasterKit */,
+				D36AD5F7F684217FDE96E311 /* CoasterRemote */,
+			);
+			productName = CoasterWidgets;
+			productReference = 99B3989273E58A148FB22601 /* CoasterWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0B48ECD11E037DA2E4A008BE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					7B7FACFC43CC0037053DCA5D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					92F9FDAEAB5025653AFDFCB1 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					A202315EA1E51CAFA677E2D6 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 506951CA041EE52D1A5E2987 /* Build configuration list for PBXProject "Coaster" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C8EDD3690C8DF62836C851E1;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4A3CCFA80382D423F5676618 /* XCLocalSwiftPackageReference "../coaster-app" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2D0B1907A412C54AADBDA9B6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				92F9FDAEAB5025653AFDFCB1 /* Coaster */,
+				A202315EA1E51CAFA677E2D6 /* CoasterWidgets */,
+				7B7FACFC43CC0037053DCA5D /* CoasterTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		899747A2C0D2C6A4574F11C3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C2C3869AFC0878B64D4EA0FA /* Assets.xcassets in Resources */,
+				3F397E47210AF064402E0D5C /* Mailbox.txt in Resources */,
+				B5AD7BA95480D514D6D53984 /* Stage.shader in Resources */,
+				29BFB1BDD3F1BB6086846D63 /* coaster.mesh in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7DCE105B550F6AC861CF618 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5214EEE7BD97F3242F7DD1E1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3B8E89EE43B253DD3617470D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				597BB3CD2DED557F91455F86 /* CoasterEntity.swift in Sources */,
+				2786421ED8EEEBAFD714E9A3 /* Snapshot.swift in Sources */,
+				F49496DF791EA82FCBD31E9E /* TimerActivity.swift in Sources */,
+				F6CCB9C20641990A256302E0 /* TimerIntents.swift in Sources */,
+				642120E8765625CB1AB3BEDF /* Widgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C68075089E993879F055C6E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A06FB1A32F7F5C8EFC9BA96 /* HandLogTests.swift in Sources */,
+				EBF84AA25CA258223228F163 /* ModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7C358F052FE487A4E960C46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5E1873DC1AB8C819587D57A /* AllCoasters.swift in Sources */,
+				4524CE771C613033408B8268 /* AppModel+Light.swift in Sources */,
+				4DF0349A887621F999462285 /* AppModel.swift in Sources */,
+				0B352DD749000509DEBD5CC6 /* Coaster.swift in Sources */,
+				826DACD67A7D3090B4C76D6E /* CoasterApp.swift in Sources */,
+				DF179EBF230895FE98B445FF /* CoasterEntity.swift in Sources */,
+				BE76CE3D17DB6E7EC9BA41C0 /* DayDots.swift in Sources */,
+				43BCA2B21B67CA486F6F6306 /* DayHours.swift in Sources */,
+				1682138EE83AC4CA590232FE /* DaysPage.swift in Sources */,
+				F544D98A5591A7001DBFD32E /* Dial.swift in Sources */,
+				B95504762AA4BCECF11710DE /* DiscFace.swift in Sources */,
+				85A841949B14E11BE148C68E /* DrinksSheet.swift in Sources */,
+				FC8708EDFEA827BE9FEBD176 /* Finish.swift in Sources */,
+				AABEF312A584A0AFB99D7487 /* Glide.swift in Sources */,
+				002D31C9124E4C3BB4646D81 /* HandLog.swift in Sources */,
+				FC9DAECE33B4E32828881D60 /* HomePage.swift in Sources */,
+				0D12CFE4E4B9AC7A06A01195 /* HoursSheet.swift in Sources */,
+				E3BBD6ADE5463A0D0A2C588C /* Hue.swift in Sources */,
+				DA3AAE2EC7401396CE8695BC /* Install.swift in Sources */,
+				22F7A50E1564DB308864073D /* LampPage.swift in Sources */,
+				932DF6AD7EAE0B616B7F3353 /* LightDesk.swift in Sources */,
+				B9F03B840719282DA197E0A9 /* LightIdeas.swift in Sources */,
+				5491377148F880BC5978091D /* LightPage.swift in Sources */,
+				602E310F24EE128A375E452C /* LiveTimer.swift in Sources */,
+				43D92DFF95EC02659B170D9E /* LookChooser.swift in Sources */,
+				6F54BE899910EEBC711874D5 /* LookGallery.swift in Sources */,
+				575CBECE3C3DB48BACA3FEFC /* Motion.swift in Sources */,
+				291F2B3FB989E87FD0D50477 /* Moves.swift in Sources */,
+				33EFC07D8F5231B3E5D29764 /* NowhereLink.swift in Sources */,
+				8D664D740C3FECC30278F440 /* OpeningFilm.swift in Sources */,
+				3977A84F41B581A90FBBB51B /* PhoneAlarm.swift in Sources */,
+				AFF01F1ACD08AD30514F0E7C /* PhoneSide.swift in Sources */,
+				963CFB802680AF46AB1CC50C /* Records.swift in Sources */,
+				E118C3765A6A2D82628DB81F /* RootView.swift in Sources */,
+				BC6F4840445A32CE474D48F4 /* Rows.swift in Sources */,
+				B8B3D2C07010AA028F915C19 /* Sample.swift in Sources */,
+				DDBA428DD3CF45A39FE987E5 /* SettingsSheets.swift in Sources */,
+				CDA38665BA14D36D5A4EE3ED /* SetupModel.swift in Sources */,
+				2858633B4E0FD161F28193E3 /* SetupPages.swift in Sources */,
+				1F5667A515295A9671755080 /* SharedMailbox.swift in Sources */,
+				AB17EA37CC91909601F05148 /* Shots.swift in Sources */,
+				1FDA567EA816BB71BEE9E95C /* SipLines.swift in Sources */,
+				0A4C5C22D59D0105E2816C74 /* SipsCard.swift in Sources */,
+				EA784C93DCC3CC1F1F317207 /* SiriIntents.swift in Sources */,
+				CBC5FED9607F72522C48500A /* Snapshot.swift in Sources */,
+				329A7EFC4B0D122F459DCCF1 /* StageDirector.swift in Sources */,
+				A4D1E6EC9C0C52391D2EAE9C /* StageRenderer.swift in Sources */,
+				EC903A0A816A011CFC215F55 /* StageView.swift in Sources */,
+				4C083960FB8BE3927DE07859 /* Strengths.swift in Sources */,
+				4B88259D8778C4DFA44BBD5E /* Style.swift in Sources */,
+				57F154D81CF02628EFC73F60 /* TimerActivity.swift in Sources */,
+				819EA916BAFFAA7A75334D82 /* TimerIntents.swift in Sources */,
+				64EF74A8086957B0B7352F6C /* TimerPage.swift in Sources */,
+				8FCF6145435E9CC229F8CD74 /* Times.swift in Sources */,
+				089839594CC57094F0FCDE09 /* Touch.swift in Sources */,
+				8C1F77FC71D9C121A61B05CA /* WaterDiary.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9511A668228DAD242E383254 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 92F9FDAEAB5025653AFDFCB1 /* Coaster */;
+			targetProxy = F5E57E0773E063FB81D4039F /* PBXContainerItemProxy */;
+		};
+		9A8E3C448E4F4F011DDAB517 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A202315EA1E51CAFA677E2D6 /* CoasterWidgets */;
+			targetProxy = 2B27627C1583A1AD5E97BDB4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1BE4C382F2DD9BB46F287796 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/CoasterWidgets.entitlements;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(COASTER_ID).widgets";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5E38BD325428FDF38D8359D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = "TEMP_836D2A0F-12E9-4BB6-B062-DEAFF76393B4" /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_SWIFT_FLAGS = "$(inherited) -Xfrontend -warn-long-expression-type-checking=700";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		882C7590D240F00D4F9A8FE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = "TEMP_836D2A0F-12E9-4BB6-B062-DEAFF76393B4" /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A0FA7E63CB6374EA6B724AAC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Coaster.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(COASTER_ID)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B4EB36D23347105D8B014953 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(COASTER_ID).tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Coaster.app/Coaster";
+			};
+			name = Debug;
+		};
+		C7A540A0D33D15CA5E576BD1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widgets/CoasterWidgets.entitlements;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(COASTER_ID).widgets";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		DF17B35F74FD3C5E54DC5504 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Coaster.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(COASTER_ID)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F5E3946747CC6BFFC877974C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(COASTER_ID).tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Coaster.app/Coaster";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1674001126AB191F0D6276EF /* Build configuration list for PBXNativeTarget "CoasterTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4EB36D23347105D8B014953 /* Debug */,
+				F5E3946747CC6BFFC877974C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		351B0580F30C32563D808869 /* Build configuration list for PBXNativeTarget "Coaster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0FA7E63CB6374EA6B724AAC /* Debug */,
+				DF17B35F74FD3C5E54DC5504 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		506951CA041EE52D1A5E2987 /* Build configuration list for PBXProject "Coaster" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E38BD325428FDF38D8359D0 /* Debug */,
+				882C7590D240F00D4F9A8FE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F45B5B052A32E2662439AAF4 /* Build configuration list for PBXNativeTarget "CoasterWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BE4C382F2DD9BB46F287796 /* Debug */,
+				C7A540A0D33D15CA5E576BD1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		4A3CCFA80382D423F5676618 /* XCLocalSwiftPackageReference "../coaster-app" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../coaster-app";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		02881E85886C3C6B8A85BD8E /* CoasterSmart */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoasterSmart;
+		};
+		2A0A08507D3F9582A23F67FE /* CoasterRemote */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoasterRemote;
+		};
+		A077D97C3A7986FFF48D9F6E /* CoasterKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoasterKit;
+		};
+		D36AD5F7F684217FDE96E311 /* CoasterRemote */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoasterRemote;
+		};
+		DBB603B6F29DFA80947FEDE8 /* CoasterKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoasterKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 0B48ECD11E037DA2E4A008BE /* Project object */;
+}

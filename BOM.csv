@@ -1,0 +1,37 @@
+part,model,where,qty,usd each,usd total,link
+HRO TYPE-C-31-M-12,TYPE-C-31-M-12,J1,1,0.1859,0.1859,https://www.lcsc.com/product-detail/C165948.html
+5.1k,0805W8F5101T5E,"R1,R2",2,0.0027,0.0054,https://www.lcsc.com/product-detail/C27834.html
+TPS2553DBVR-1,TPS2553DBVR-1,U9,1,0.4981,0.4981,https://www.lcsc.com/product-detail/C111738.html
+51k,0805W8F5102T5E,R36,1,0.0038,0.0038,https://www.lcsc.com/product-detail/C17737.html
+100nF,CC0805KRX7R9BB104,"C37,C7,C5,C36,C20,C21,C22,C23,C24,C25,C26,C27,C28,C29,C30,C31,C32,C33,C34,C35",20,0.0189,0.3780,https://www.lcsc.com/product-detail/C49678.html
+1R,1206W4F100KT5E,R37,1,0.0127,0.0127,https://www.lcsc.com/product-detail/C17928.html
+22uF,CL21A226MAQNNNE,"C38,C39,C4",3,0.0521,0.1563,https://www.lcsc.com/product-detail/C45783.html
+10k,0805W8F1002T5E,"R38,R3,R4,R5,R6,R9,R14",7,0.0031,0.0217,https://www.lcsc.com/product-detail/C17414.html
+AMS1117-3.3,AMS1117-3.3,U4,1,0.2003,0.2003,https://www.lcsc.com/product-detail/C6186.html
+10uF,CL21A106KAYNNNE,"C3,C6",2,0.0220,0.0440,https://www.lcsc.com/product-detail/C15850.html
+ESP32-C3-WROOM-02-N4,ESP32-C3-WROOM-02-N4,U1,1,3.0243,3.0243,https://www.lcsc.com/product-detail/C2934560.html
+1uF,CL21B105KBFNNNE,"C8,C11",2,0.0181,0.0362,https://www.lcsc.com/product-detail/C28323.html
+TS-1088-AR02016,TS-1088-AR02016,"SW3,SW2",2,0.0502,0.1004,https://www.lcsc.com/product-detail/C720477.html
+Alps SKRTLAE010,SKRTLAE010,SW1,1,0.1431,0.1431,https://www.lcsc.com/product-detail/C110293.html
+HIR17-21C/L289/TR8,HIR17-21C/L289/TR8,D4,1,0.1208,0.1208,https://www.lcsc.com/product-detail/C264434.html
+10R,0805W8F100JT5E,R27,1,0.0036,0.0036,https://www.lcsc.com/product-detail/C17415.html
+33R,0805W8F330JT5E,R12,1,0.0055,0.0055,https://www.lcsc.com/product-detail/C17634.html
+AO3400A,AO3400A,"Q6,Q4,Q5",3,0.0780,0.2340,https://www.lcsc.com/product-detail/C20917.html
+100k,0805W8F1003T5E,"R11,R13,R15,R26,R19,R22",6,0.0034,0.0204,https://www.lcsc.com/product-detail/C149504.html
+PT17-21C/L41/TR8,PT17-21C/L41/TR8,Q7,1,0.0634,0.0634,https://www.lcsc.com/product-detail/C100090.html
+1k,0805W8F1001T5E,R10,1,0.0028,0.0028,https://www.lcsc.com/product-detail/C17513.html
+AO3401A,AO3401A,Q2,1,0.0788,0.0788,https://www.lcsc.com/product-detail/C15127.html
+2N7002,2N7002,Q3,1,0.0150,0.0150,https://www.lcsc.com/product-detail/C8545.html
+47uF,CL31A476MPHNNNE,"C1,C2",2,0.0902,0.1804,https://www.lcsc.com/product-detail/C96123.html
+SN74AHCT1G125DBVR(UMW),SN74AHCT1G125DBVR(UMW),U5,1,0.0538,0.0538,https://www.lcsc.com/product-detail/C20617903.html
+330R,0805W8F3300T5E,R17,1,0.0031,0.0031,https://www.lcsc.com/product-detail/C17630.html
+SK6812MINI-EA,SK6812MINI-EA,"LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9,LED10,LED11,LED12,LED13,LED14,LED15,LED16",16,0.0787,1.2592,https://www.lcsc.com/product-detail/C5378731.html
+KOTL Z3OC1T8219731,Z3OC1T8219731,M1,1,1.3901,1.3901,https://www.lcsc.com/product-detail/C2894731.html
+B5819W SL,B5819W SL,"D1,D2",2,0.0235,0.0470,https://www.lcsc.com/product-detail/C8598.html
+MLT-8530,MLT-8530,BZ1,1,0.1959,0.1959,https://www.lcsc.com/product-detail/C94599.html
+10R,1206W4F100JT5E,R20,1,0.0048,0.0048,https://www.lcsc.com/product-detail/C17903.html
+heat-set insert M2 x 3 mm,,case,3,,,
+M2 x 6 mm pan head screw,,case,3,,,
+silicone foot 9 x 1 mm,,case,6,,,
+usb-c data cable and 5 V 1 A supply,,case,1,,,
+"parts on one board, before board, assembly and shipping",,,,,8.49,

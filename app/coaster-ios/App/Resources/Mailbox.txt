@@ -1,0 +1,8 @@
+# One mailbox for everybody you give this app to.
+# Fill in the three lines with the details from your HiveMQ Cloud account and build the app again.
+# Nobody else then needs an account. Leave them empty, and the app asks each person for a mailbox of their own.
+# Anyone who gets a copy of the app also gets these details, so make a user name just for this and never use a password you use elsewhere.
+
+address =
+user =
+password =

@@ -1,0 +1,154 @@
+(footprint "IR_0805_Everlight_17-21C"
+	(version 20241229)
+	(generator "coaster_fps")
+	(layer "F.Cu")
+	(descr "Everlight HIR17-21C (1 cathode, 2 anode) and PT17-21C (1 emitter, 2 collector), 2.0 x 1.25 x 1.0 mm, lens up")
+	(property "Reference" "REF**"
+		(at 0 -1.5 0)
+		(layer "F.SilkS")
+		(uuid "941a43b0-10ae-5f0c-a90a-d9827c199891")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "IR_0805_Everlight_17-21C"
+		(at 0 1.5 0)
+		(layer "F.Fab")
+		(uuid "ae94d4fc-5b9f-593c-9cc7-9f953af51387")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at -1 0)
+		(size 0.8 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "cde30f24-c17a-5a63-b76f-040a5aa680bd")
+	)
+	(pad "2" smd roundrect
+		(at 1 0)
+		(size 0.8 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "1fe8423d-6270-55c0-83e1-eddd8406a2f4")
+	)
+	(fp_line
+		(start -1.75 -0.9)
+		(end 1.65 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "788a71a6-7851-516a-8b23-b3771cc8fdc6")
+	)
+	(fp_line
+		(start 1.65 -0.9)
+		(end 1.65 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1573de19-a664-5262-819e-59f6b6e4d183")
+	)
+	(fp_line
+		(start 1.65 0.9)
+		(end -1.75 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b47a1dd4-7524-5ad9-bd0d-f92704fc90b3")
+	)
+	(fp_line
+		(start -1.75 0.9)
+		(end -1.75 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1e53e328-39d8-5466-b1a4-c175328801f6")
+	)
+	(fp_line
+		(start -1 -0.625)
+		(end 1 -0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a34af580-965b-581a-9774-f70b21c74f98")
+	)
+	(fp_line
+		(start 1 -0.625)
+		(end 1 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cac8abd9-4ffc-58a6-b59e-d412402120f4")
+	)
+	(fp_line
+		(start 1 0.625)
+		(end -1 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8a7f807d-d194-5408-a61b-ad9b37815fad")
+	)
+	(fp_line
+		(start -1 0.625)
+		(end -1 -0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "959e4186-31dc-56e3-b2cb-cc3fb6896d0c")
+	)
+	(fp_line
+		(start -0.6 -0.625)
+		(end -0.6 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "124c5ebe-2ed2-5517-818b-f9b7a62ccd0e")
+	)
+	(fp_line
+		(start -1.64 -0.8)
+		(end -1.64 0.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7308af99-da1d-5eab-9268-cf1fce86f4b5")
+	)
+	(model "${KIPRJMOD}/lib/3d/IR_0805_Everlight_17-21C.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

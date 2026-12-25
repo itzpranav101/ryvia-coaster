@@ -1,0 +1,6 @@
+.DS_Store
+.pio/
+.build/
+DerivedData/
+xcuserdata/
+__pycache__/

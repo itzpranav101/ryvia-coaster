@@ -1,0 +1,17 @@
+{
+ "rotation": {
+  "SOT-23": 180,
+  "SOT-23-5": 270,
+  "SOT-23-6": 270,
+  "SOT-223-3_TabPin2": 180,
+  "Buzzer_MLT-8530": -90,
+  "USB_C_HRO_TYPE-C-31-M-12": 0,
+  "Motor_KOTL_Z3OC1T8219731": 90
+ },
+ "rotation_by_part": {"Q7": 180},
+ "offset": {
+  "USB_C_HRO_TYPE-C-31-M-12": [0, -1.42],
+  "Motor_KOTL_Z3OC1T8219731": [0, -0.95],
+  "SOT-223-3_TabPin2": [-0.18, 0]
+ }
+}

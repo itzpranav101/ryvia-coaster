@@ -1,0 +1,7 @@
+K="${KICAD_APP:-/Applications/KiCad/KiCad.app}/Contents"
+export KICAD10_SYMBOL_DIR="$K/SharedSupport/symbols"
+export KICAD10_FOOTPRINT_DIR="$K/SharedSupport/footprints"
+export KICAD10_3DMODEL_DIR="$K/SharedSupport/3dmodels"
+export KICAD10_TEMPLATE_DIR="$K/SharedSupport/template"
+export KCLI="$K/MacOS/kicad-cli"
+export KPY="$K/Frameworks/Python.framework/Versions/3.9/bin/python3"
